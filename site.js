@@ -8,7 +8,7 @@
   var groups = [
     '.statement p', 'section h2', 'section .lead', '.more', '.steps li', '.greens li',
     '.feature > div', '.feature > img', '.feature > .sticker-wrap', '.how-grid > .sticker-wrap',
-    '.stats > div', '.press > *', '.follow-box', '.lines > div', '.cta-box', '.band p', '.pills li'
+    '.stats > div', '.benefits li', '.press > *', '.follow-box', '.lines > div', '.cta-box', '.band p', '.pills li'
   ];
   var els = document.querySelectorAll(groups.join(','));
   els.forEach(function(el){
