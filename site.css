@@ -264,3 +264,4 @@ header.home .logo{visibility:hidden}
 .benefits b{display:block;font-weight:900;color:var(--green);font-size:17px;line-height:1.3}
 .benefits span{display:block;color:var(--muted);font-size:15px;line-height:1.45;margin-top:2px}
 @media(max-width:600px){.benefits{grid-template-columns:minmax(0,1fr)}}
+.benefits.one{grid-template-columns:minmax(0,1fr);gap:18px}
