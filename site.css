@@ -227,6 +227,6 @@ header.home .logo{visibility:hidden}
 
 /* Romaine cursor (mouse/trackpad only) */
 @media(hover:hover) and (pointer:fine){
-  html,body{cursor:url("images/cursor-romaine.svg") 7 7,auto}
-  a,button,.btn,[role=button]{cursor:url("images/cursor-romaine.svg") 7 7,pointer}
+  html,body{cursor:url("images/cursor-romaine.svg") 9 9,auto}
+  a,button,.btn,[role=button]{cursor:url("images/cursor-romaine.svg") 9 9,pointer}
 }
