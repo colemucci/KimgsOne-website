@@ -265,3 +265,6 @@ header.home .logo{visibility:hidden}
 .benefits span{display:block;color:var(--muted);font-size:15px;line-height:1.45;margin-top:2px}
 @media(max-width:600px){.benefits{grid-template-columns:minmax(0,1fr)}}
 .benefits.one{grid-template-columns:minmax(0,1fr);gap:18px}
+.hero>img.ground{object-position:30% 45%}
+@media(max-width:600px){.hero>img.ground{object-position:22% 45%}}
+@media(min-width:901px){.story-hero>.wrap{justify-items:end;text-align:right}.story-hero>.wrap p{margin-left:auto}.story-hero::after{background:linear-gradient(to top,rgba(10,40,20,.85) 0%,rgba(10,40,20,.35) 35%,rgba(10,40,20,0) 60%),linear-gradient(to left,rgba(10,40,20,.45),rgba(10,40,20,0) 50%)}}
