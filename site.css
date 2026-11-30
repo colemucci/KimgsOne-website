@@ -224,3 +224,9 @@ header.home .logo{visibility:hidden}
 .hero:has(.hero-logo)::before{height:min(480px,60%);background:linear-gradient(to bottom,rgba(10,40,20,.75),rgba(10,40,20,.35) 60%,rgba(10,40,20,0))}
 @media(max-width:600px){.stats{grid-template-columns:minmax(0,1fr)}}
 .ticker .flag{display:inline-block;height:.8em;width:auto;vertical-align:-.05em;margin-left:6px;border:1px solid rgba(15,58,29,.25);border-radius:2px}
+
+/* Romaine cursor (mouse/trackpad only) */
+@media(hover:hover) and (pointer:fine){
+  html,body{cursor:url("images/cursor-romaine.svg") 7 7,auto}
+  a,button,.btn,[role=button]{cursor:url("images/cursor-romaine.svg") 7 7,pointer}
+}
