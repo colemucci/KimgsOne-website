@@ -1,6 +1,6 @@
 /* Brand: KingsOne green #19542c and Lato, from the logo (Lato Black "KINGS" + Lato Light "ONE").
    Vibe: big full-bleed photography, soft warm-white ground, generous space, rounded photo cards. */
-:root{color-scheme:light;--green:#19542c;--green-dk:#0f3a1d;--lime:#c8e86b;--ink:#13261b;--muted:#53675a;--ground:#f6f5ef;--white:#fff}
+:root{color-scheme:light;--green:#19542c;--green-dk:#0f3a1d;--lime:#c8e86b;--ink:#13261b;--muted:#53675a;--ground:#f3ead6;--paper:#faf5ea;--white:#fffdf8}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
 body{background:var(--ground);color:var(--ink);font:18px/1.6 Lato,system-ui,sans-serif;overflow-x:clip;margin:0}
@@ -38,7 +38,7 @@ h2{font-size:clamp(34px,4.6vw,60px);line-height:1.04;letter-spacing:-.02em;margi
 .statement p{font-size:clamp(30px,4.4vw,58px);line-height:1.15;letter-spacing:-.02em;font-weight:300;color:var(--green);margin:0;max-width:24ch}
 .statement b{font-weight:900}
 
-.how{background:var(--white)}
+.how{background:var(--paper)}
 .how-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:center}
 .how-grid>img{width:100%;height:100%;min-height:360px;object-fit:cover;border-radius:28px}
 .steps{list-style:none;padding:0;margin:36px 0 0;display:grid;gap:26px}
@@ -113,7 +113,7 @@ footer img{height:22px;width:auto}
 .feature .lead{font-size:19px}
 .pills{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 0;padding:0;list-style:none}
 .pills li{background:#e9f3dc;color:var(--green);font-weight:700;font-size:15px;padding:8px 16px;border-radius:999px}
-.cta-band{background:var(--white);padding-top:0}
+.cta-band{background:var(--paper);padding-top:0}
 .cta-box .btn{justify-self:start}
 .cta-box{background:var(--green);color:#fff;border-radius:32px;padding:clamp(36px,6vw,72px);display:grid;grid-template-columns:minmax(0,1.4fr) auto;gap:28px;align-items:center}
 .cta-box h2{color:#fff;margin:0 0 10px}
@@ -142,7 +142,7 @@ footer img{height:22px;width:auto}
 .featured a{display:inline-flex;flex-wrap:wrap;gap:6px;align-items:baseline;text-decoration:none;color:var(--green);border:1px solid #d6dccb;border-radius:999px;padding:12px 22px;background:var(--white);font-size:17px}
 .featured a:hover{border-color:var(--green)}
 .featured span{color:var(--muted)}
-.press-sec{background:var(--white)}
+.press-sec{background:var(--paper)}
 .press{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:center}
 .cover{aspect-ratio:3/4;border-radius:16px;background:linear-gradient(160deg,#2c6b40,#0f3a1d);color:#fff;padding:28px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 18px 40px -20px rgba(15,58,29,.6)}
 .cover span{font-weight:900;font-size:26px;line-height:1.05;text-transform:uppercase}
@@ -284,3 +284,13 @@ header.home .logo{visibility:hidden}
 @media(max-width:700px){.crew{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
 @media(prefers-reduced-motion:reduce){.crew img{transition:none}}
 @media(max-width:700px){.crew img:last-child:nth-child(odd){grid-column:1/-1;width:calc(50% - 6px);justify-self:center}}
+
+/* Warmth: cream ground with a faint greenhouse-glass pattern */
+body,.how,.cta-band,.press-sec,.follow-sec,.featured{background-image:url("images/glass-pattern.svg");background-size:192px 144px}
+/* Oval stamp sticker */
+.sticker.stamp{width:150px;height:104px;border-radius:50%;background:var(--lime);border:3px solid var(--green-dk);box-shadow:0 10px 24px -10px rgba(15,58,29,.5),inset 0 0 0 5px var(--lime),inset 0 0 0 7px var(--green-dk);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;line-height:1;top:-22px;right:-14px;transform:rotate(-10deg)}
+.stamp small{font-size:10px;font-weight:900;letter-spacing:.14em}
+.stamp b{font-size:21px;font-weight:900;letter-spacing:.01em}
+.motion .sticker.stamp{animation:stampwob 4s ease-in-out infinite}
+@keyframes stampwob{0%,100%{transform:rotate(-10deg)}50%{transform:rotate(-4deg) scale(1.04)}}
+@media(max-width:600px){.sticker.stamp{width:116px;height:82px;top:-16px;right:-6px}.stamp b{font-size:16px}.stamp small{font-size:8px}}
