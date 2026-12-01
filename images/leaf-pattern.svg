@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="280" viewBox="0 0 280 280">
+  <defs>
+    <!-- romaine leaf -->
+    <g id="r"><path d="M0 22C-7 12-7-6 0-22 7-6 7 12 0 22z"/><path d="M0 20V-18M0 4l-4-4M0 4l4-4M0-6l-3-3M0-6l3-3"/></g>
+    <!-- butter leaf (round, ruffled) -->
+    <g id="b"><path d="M0 14C-12 14-16 2-12-6-9-12-4-14 0-12 4-14 9-12 12-6 16 2 12 14 0 14z"/><path d="M0 13V-6M0 4l-5-4M0 4l5-4"/></g>
+    <!-- sprout -->
+    <g id="s"><path d="M0 12V-2"/><path d="M0-2C-2-9-8-11-12-9-10-4-5-2 0-2z"/><path d="M0-2C2-8 7-10 11-8 9-3 4-2 0-2z"/></g>
+  </defs>
+  <g fill="none" stroke="#19542c" stroke-opacity=".09" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <use href="#r" transform="translate(40 46) rotate(-24)"/>
+    <use href="#b" transform="translate(150 34) rotate(18)"/>
+    <use href="#s" transform="translate(236 72) rotate(-8)"/>
+    <use href="#s" transform="translate(96 120) rotate(22)"/>
+    <use href="#r" transform="translate(196 150) rotate(36)"/>
+    <use href="#b" transform="translate(42 196) rotate(-30)"/>
+    <use href="#r" transform="translate(130 236) rotate(-58) scale(.8)"/>
+    <use href="#s" transform="translate(250 230) rotate(14) scale(1.1)"/>
+  </g>
+</svg>

@@ -286,7 +286,7 @@ header.home .logo{visibility:hidden}
 @media(max-width:700px){.crew img:last-child:nth-child(odd){grid-column:1/-1;width:calc(50% - 6px);justify-self:center}}
 
 /* Warmth: cream ground with a faint greenhouse-glass pattern */
-body,.how,.cta-band,.press-sec,.follow-sec,.featured{background-image:url("images/glass-pattern.svg");background-size:192px 144px}
+body,.how,.cta-band,.press-sec,.follow-sec,.featured{background-image:url("images/leaf-pattern.svg");background-size:280px 280px}
 /* Oval stamp sticker */
 .sticker.stamp{width:150px;height:104px;border-radius:50%;background:var(--lime);border:3px solid var(--green-dk);box-shadow:0 10px 24px -10px rgba(15,58,29,.5),inset 0 0 0 5px var(--lime),inset 0 0 0 7px var(--green-dk);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;line-height:1;top:-22px;right:-14px;transform:rotate(-10deg)}
 .stamp small{font-size:10px;font-weight:900;letter-spacing:.14em}
