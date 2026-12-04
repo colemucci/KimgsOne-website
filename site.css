@@ -308,3 +308,18 @@ header.home .logo{visibility:hidden}
 .news-copy .lead{margin-bottom:30px;font-size:clamp(18px,1.6vw,21px)}
 @media(max-width:860px){.feature-news{grid-template-columns:minmax(0,1fr)}.feature-news.flip .cover-img{order:0}.cover-img.big{max-width:340px}}
 @media(max-width:600px){.stats>div:last-child:nth-child(odd){grid-column:1/-1}}
+
+/* Top strip: Forbes + Greenhouse Canada */
+.announce{justify-content:center;gap:clamp(24px,5vw,72px);padding-block:0}
+.announce .ann{display:flex;align-items:center;gap:10px;color:inherit;text-decoration:none;padding-block:13px}
+.announce .ann:hover b{transform:translateX(4px)}
+.announce .ann-1{position:relative}
+.announce .ann-1::after{content:"";position:absolute;right:calc(-1*clamp(12px,2.5vw,36px));top:50%;width:6px;height:6px;margin-top:-3px;border-radius:50%;background:var(--green-dk)}
+@media(max-width:760px){
+  .announce{display:grid;justify-content:stretch;padding-block:0}
+  .announce .ann{grid-area:1/1;justify-content:space-between;padding-block:11px;animation:annswap 10s infinite}
+  .announce .ann-1::after{display:none}
+  .announce .ann-2{animation-delay:-5s}
+}
+@keyframes annswap{0%,45%{opacity:1;visibility:visible}50%,95%{opacity:0;visibility:hidden}100%{opacity:1;visibility:visible}}
+@media(max-width:760px) and (prefers-reduced-motion:reduce){.announce .ann{animation:none}.announce .ann-2{display:none}}
