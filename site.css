@@ -294,13 +294,16 @@ header.home .logo{visibility:hidden}
 @media(max-width:600px){.sticker.stamp{width:116px;height:82px;top:-16px;right:-6px}.stamp b{font-size:16px}.stamp small{font-size:8px}}
 
 /* In the news */
-.news{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(32px,5vw,72px);margin-top:40px}
-.news-item{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:28px;align-items:center}
-.news-item:nth-child(2) .cover-img{transform:rotate(2deg)}
-.news-item:nth-child(2) .cover-img:hover{transform:rotate(0)}
-.news-item h3{font-size:clamp(22px,2.2vw,28px);font-weight:900;color:var(--green);margin:0 0 6px;line-height:1.15}
-.news-item .kicker{font-size:17px;margin:0 0 10px}
-.news-item .lead{font-size:16px}
-.news-item .more{margin-top:14px}
-@media(max-width:960px){.news{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:520px){.news-item{grid-template-columns:minmax(0,1fr)}.news-item .cover-img{max-width:220px}}
+.news-title{text-align:center;font-size:clamp(40px,6vw,76px);margin-bottom:clamp(40px,6vw,80px)}
+.feature-news{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(36px,6vw,100px);align-items:center}
+.feature-news+.feature-news{margin-top:clamp(64px,9vw,128px)}
+.feature-news.flip .cover-img{order:2;transform:rotate(2.5deg)}
+.feature-news.flip .cover-img:hover{transform:rotate(0) scale(1.02)}
+.cover-img.big{max-width:460px;width:100%;justify-self:center;border-radius:14px;box-shadow:0 40px 70px -30px rgba(15,58,29,.55)}
+.cover-img.big:hover{transform:rotate(0) scale(1.02)}
+.news-tag{display:inline-block;background:var(--lime);color:var(--green-dk);font-weight:900;font-size:14px;letter-spacing:.04em;text-transform:uppercase;padding:8px 16px;border-radius:999px;margin-bottom:20px}
+.news-copy h3{font-size:clamp(32px,4.2vw,56px);line-height:1.04;letter-spacing:-.02em;font-weight:900;color:var(--green);margin:0 0 22px}
+.news-copy blockquote{margin:0 0 30px;padding-left:22px;border-left:4px solid var(--lime);font-size:clamp(19px,1.8vw,23px);line-height:1.5;color:var(--ink);font-weight:300}
+.news-copy cite{display:block;margin-top:12px;font-style:normal;font-weight:900;font-size:16px;color:var(--green)}
+.news-copy .lead{margin-bottom:30px;font-size:clamp(18px,1.6vw,21px)}
+@media(max-width:860px){.feature-news{grid-template-columns:minmax(0,1fr)}.feature-news.flip .cover-img{order:0}.cover-img.big{max-width:340px}}
